@@ -22,7 +22,6 @@ news_api_app/
 
 ## 起動方法
 1. NewsAPI で APIキーを取得
-2. `.env.example` を `.env` にコピー
-3. `pip install -r requirements.txt`
-4. `uvicorn main:app --reload`
-5. `index.html` をブラウザで開く
+2. `pip install -r requirements.txt`
+3. `uvicorn main:app --reload`
+4. `index.html` をブラウザで開く
